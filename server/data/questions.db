@@ -1,0 +1,9 @@
+{"id":"298760d2-9370-40ec-bd8a-879616622fd3","sessionId":"7b86ce77-bbc0-4846-aa42-37b040e4921b","question":"what is recursion ?","category":"Concept Understanding","timestamp":"2026-07-06T08:45:56.185Z","_id":"34jzDp2v6wYrG4tN"}
+{"id":"19973f2d-7376-4e20-ae3d-3dec4e7b64ee","sessionId":"4a0cca70-9b74-4b51-b924-cfe615f70dcb","question":"what is multithreading?","category":"Concept Understanding","timestamp":"2026-08-27T07:04:31.360Z","_id":"Bk33VA8iC8QINlZj"}
+{"id":"f4da5644-5c76-40f7-9ec1-a0177e9dda2e","sessionId":"1bb7f46b-c0fc-4c51-8af6-955824868452","question":"what is searching","category":"Concept Understanding","timestamp":"2026-08-27T06:24:21.282Z","_id":"Plgl1GIHCSo7EDvP"}
+{"id":"cf2455bf-7a61-4621-a63a-fa1ffe03dd4a","sessionId":"6c030fde-ba5b-4c71-9e4f-cc2e1900cdc1","question":"why functions are used ?","category":"General","timestamp":"2026-09-20T15:46:13.697Z","_id":"Prdjlz89S8msGWkz"}
+{"id":"64154c3c-0ef5-4a99-914e-9f7aaa0219bd","sessionId":"2b8b3797-0740-4eac-95a6-a1a3bae4f21a","question":"not able to understand","category":"Clarification","timestamp":"2026-08-27T06:50:03.691Z","_id":"WL0Ggz2K8JvD7O0a"}
+{"id":"6d19ecce-f5d0-4ed0-bd93-af90c499923d","sessionId":"8f93f18d-9ed8-41a9-924e-2222e472bcef","question":"explain with real time example","category":"Concept Understanding","timestamp":"2026-08-27T06:35:43.838Z","_id":"jtNwvRAjbBrrQUGm"}
+{"id":"1fda2e24-dca4-469f-8130-10909ee776b5","sessionId":"610cf01c-3ae0-4370-abaa-9a43b915b2c8","question":"Can't understand today's topic","category":"Clarification","timestamp":"2026-07-06T09:01:39.788Z","_id":"kGbo53yjRfp0K7Hq"}
+{"id":"b601b318-3e32-442f-9661-bc364c299577","sessionId":"0ed9e141-ec0e-4735-a0c8-e4b042bf1463","question":"well explained","category":"Concept Understanding","timestamp":"2026-07-06T09:20:04.763Z","_id":"kuBU2UgeuiEabVdT"}
+{"$$indexCreated":{"fieldName":"sessionId","unique":false,"sparse":false}}

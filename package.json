@@ -1,0 +1,15 @@
+{
+  "name": "classpulse-ai-workspace",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client && npm install --prefix mobile",
+    "start:server": "npm run dev --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "start:mobile": "npm run start --prefix mobile",
+    "dev:all": "concurrently \"npm run start:server\" \"npm run start:mobile\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
